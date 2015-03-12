@@ -1,4 +1,4 @@
-Welcome to the Hemsideprojekt-2 wiki!
+Det här är startsidan för wikin! Här finns länkar till all dokumentation.
 
 ## Planering
 * [Kundbeskrivning](https://github.com/itgsod-fredrik-svahn/Hemsideprojekt-2/wiki/1.1-Kundbeskrivning)
