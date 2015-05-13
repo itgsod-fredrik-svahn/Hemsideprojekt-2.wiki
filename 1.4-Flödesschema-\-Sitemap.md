@@ -9,9 +9,9 @@ Den fjärde knappen i menyraden leder till "Kurser"-sidan, där information om k
 
 Den femte knappen leder till "Galleri", vilket är en samling foton på skolan och dess elever/lärare. "Galleri-sidan" är menad att locka de som söker till skolan och inte vet hur den ser ut. "Galleri-knappen" ligger runt en rule of thirds linje, vilket bidrar till att nya besökare enkelt kan hitta fram till den avdelningen.
 
-Den sista knappen i menyraden leder till "Schema". Här kommer inforutan att innehålla schemat för olika klasser/personer.
+Den näst sista knappen i menyraden leder till "Schema". Här kommer inforutan att innehålla schemat för olika klasser/personer.
 
-Till vänster finns en ruta som säger "Logga in för att sjukanmäla dig". Detta kanske inte var det bästa sättet att visa sjukanmälningsdelen av sidan, men jag orkar verkligen inte göra om min mockup för en sådan detalj. Rutan säger helt enkelt att inloggning krävs för att hantera sina sjukanmälningar. Informationen här kommer att vara ganska ytlig, och kommer inte att visa något i stor detalj. Lite enkel statistik räcker.
+Den sista knappen leder till "Din Profil". Där kan man hitta information som t.ex. betyg på inlämningar, men man kan också sjukanmäla sig där.
 
 
 ## Sitemap
